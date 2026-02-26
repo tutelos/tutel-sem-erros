@@ -1,0 +1,1 @@
+print ("bem vindo python kauan 2000")
